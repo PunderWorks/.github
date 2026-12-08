@@ -21,7 +21,9 @@ These designs are entirely open source and open to contribution.
 | [Snips Controllers](https://github.com/PunderWorks/SnipsControllers) | Wireless handheld controllers for droids, built to pair with Amidala |
 | [DroidCANBridge](https://github.com/PunderWorks/DroidCANBridge) | Small, inexpensive CAN-to-UART bridge so non-CAN droid components can join a CAN bus |
 | [DroidPowerSense](https://github.com/PunderWorks/DroidPowerSense) | Inline battery switch, protection and telemetry board, reporting over CAN FD and UART |
-| [PowerBoards](https://github.com/PunderWorks/PowerBoards) | Small PCBs for power regulation and distribution |
+| [PowerBoards](https://github.com/PunderWorks/PowerBoards) | Small PCBs for power regulation and distribution: [Regulator](https://github.com/PunderWorks/PowerBoards/tree/main/PCB/regulator) (a plug-in Pololu regulator feeding four outputs), [Distribution](https://github.com/PunderWorks/PowerBoards/tree/main/PCB/distribution) (six terminals in a 3 x 2 grid) and [Distribution, inline](https://github.com/PunderWorks/PowerBoards/tree/main/PCB/distribution-inline) (five terminals in a single row) |
+| [SwitchBoard](https://github.com/PunderWorks/SwitchBoard) | Pass-through power board that lets a small, low-power switch turn a high-current supply on and off |
+| [WirelessCAN](https://github.com/PunderWorks/WirelessCAN) | Small ESP32-C3 board that carries CAN bus traffic over ESP-NOW, so separate droid sections can share one CAN bus with no wire between them |
 
 ## Contributing
 
